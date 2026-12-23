@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ทดลองเล่นฟรี! ข้อสอบจริง O-NET ป.6 & ม.3 by ครูมด</title>
+<style>
+body{font-family:'Sarabun',sans-serif;background:#F4F9FD;color:#1E1B4B;margin:0;padding:16px;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto}
+.head{background:linear-gradient(135deg,#B3E5FC,#E1F5FE);border:2px solid #0288D1;border-radius:18px;padding:16px;text-align:center;margin-bottom:14px}
+.head h1{margin:0 0 4px 0;font-size:1.3rem;color:#01579B}
+.bar{position:sticky;top:8px;z-index:99;background:#FFF;border:2px solid #0277BD;border-radius:12px;padding:10px 14px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;font-weight:bold;box-shadow:0 4px 10px rgba(0,0,0,0.08)}
+.badge{background:#0277BD;color:#FFF;padding:3px 10px;border-radius:12px}
+.btn{background:#FFF59D;border:1.5px solid #FBC02D;color:#1E1B4B;padding:5px 10px;border-radius:8px;font-weight:bold;cursor:pointer;font-family:inherit}
+.card{background:#FFF;border-radius:16px;padding:16px;margin-bottom:16px;border:1px solid #B3E5FC}
+.tag{display:inline-block;background:#E1F5FE;color:#0277BD;font-size:0.8rem;font-weight:bold;padding:2px 10px;border-radius:10px;margin-bottom:6px}
+.qt{font-size:1.02rem;font-weight:bold;margin:0 0 10px 0;white-space:pre-line}
+.grid{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+.opt{text-align:left;background:#FAFAFA;border:2px solid #E0E0E0;border-radius:10px;padding:10px 12px;font-size:0.95rem;font-weight:bold;cursor:pointer;font-family:inherit}
+.opt.ok{background:#C8E6C9!important;border-color:#2E7D32!important;color:#1B5E20!important}
+.opt.no{background:#FFCDD2!important;border-color:#C62828!important;color:#B71C1C!important}
+.exp{margin-top:10px;background:#FFFDE7;border-left:4px solid #FBC02D;border-radius:8px;padding:10px;font-size:0.93rem}
+.promo{background:linear-gradient(135deg,#FCE4EC,#F8BBD0);border:2px solid #EC407A;border-radius:16px;padding:16px;text-align:center;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <h1>🎁 ตัวอย่างทดลองเล่นฟรี! ข้อสอบจริง O-NET ป.6 & ม.3 (5 ข้อ)</h1>
+    <div>กดเลือกคำตอบปุ๊บ รู้คะแนนพร้อมคำแปลและทริคตัดช้อยส์ทันที • by ครูมด</div>
+  </div>
+  <div class="bar">
+    <div>ทำแล้ว: <span class="badge" id="pr">0/5</span> คะแนน: <span class="badge" id="sc">0</span></div>
+    <button class="btn" onclick="rs()">🔄 เริ่มใหม่</button>
+  </div>
+  <div id="qz"></div>
+  <div class="promo">
+    <div style="font-size:1.15rem;font-weight:bold;color:#880E4F;">✨ ชอบแบบนี้ใช่ไหมคะ? รับชุดเต็มครบทุกข้อได้เลย! ✨</div>
+    <div style="margin:6px 0;font-size:0.95rem;">📌 <b>O-NET ป.6</b> (ชุดละ 32 ข้อ) • <b>O-NET ม.3</b> (ครบ 3 ปี 96 ข้อ) • <b>สอบเข้า ม.4</b> (200 ข้อ)<br>🌷 <b>กลุ่ม VIP ครูมด ตลอดชีพ 299.-</b> โหลดได้ครบทุกชุดในเพจ + อัปเดตฟรีตลอดชีพ!</div>
+    <div style="font-weight:bold;color:#AD1457;">ทักแชทเพจ FB : ใบงานสื่อการสอน by ครูมด-อังกฤษพิมพ์ตอบได้</div>
+  </div>
+</div>
+<script>
+const data = [
+  { tag: "ตัวอย่าง O-NET ป.6 — ข้อ 1 (บทสนทนา)", q: "1. Jane: You look worried. _____?\nJoy: I have to do a presentation this afternoon.", opts: ["1. What’s wrong", "2. How’s your plan", "3. What do you have", "4. How is the presentation"], ans: 0, tr: "เจน: เธอดูกังวลนะ เป็นอะไรหรือเปล่า? / จอย: บ่ายนี้ฉันต้องออกไปนำเสนองานหน้าชั้นเรียนน่ะ", ex: "เวลาเห็นเพื่อนทำหน้ากังวลหรือไม่สบายใจ คำถามทักทายที่ตรงความหมายที่สุดคือ What’s wrong? (เกิดอะไรขึ้น / เป็นอะไรหรือเปล่า?) ค่ะ" },
+  { tag: "ตัวอย่าง O-NET ป.6 — ข้อ 2 (ป้ายสัญลักษณ์)", svg: "<div style='text-align:center;margin:8px 0;'><svg width='110' height='90' viewBox='0 0 120 100'><rect x='5' y='5' width='110' height='90' rx='8' fill='#1A237E' stroke='#FFF' stroke-width='3'/><circle cx='38' cy='45' r='13' fill='none' stroke='#FFF' stroke-width='3'/><circle cx='82' cy='45' r='13' fill='none' stroke='#FFF' stroke-width='3'/><polyline points='38,45 55,28 75,28 82,45 58,45 55,28' fill='none' stroke='#FFF' stroke-width='3'/><text x='60' y='82' font-family='sans-serif' font-weight='bold' font-size='15' fill='#FFF' text-anchor='middle'>BIKE LANE</text></svg></div>", q: "2. What does this sign mean?", opts: ["1. Only cars are allowed here.", "2. The lane is only for bicycles.", "3. Students should stay in this lane.", "4. No vehicles are allowed near this area."], ans: 1, tr: "ป้ายสัญลักษณ์นี้หมายความว่าอย่างไร?", ex: "ป้ายรูปจักรยานพร้อมข้อความ 'BIKE LANE' หมายถึง ช่องทางเดินรถสำหรับจักรยานเท่านั้น (The lane is only for bicycles.) ค่ะ" },
+  { tag: "ตัวอย่าง O-NET ป.6 — ข้อ 3 (ปริศนาคำทาย)", q: "3. Frank: I have “hands and a face, but can’t hold anything or smile.” What am I?\nMali: _____.", opts: ["1. A table", "2. A clock", "3. A house", "4. A mountain"], ans: 1, tr: "แฟรงก์: ฉันมีเข็ม (hands) และหน้าปัด (face) แต่ถืออะไรไม่ได้และยิ้มไม่ได้ ฉันคืออะไร? / มะลิ: นาฬิกา", ex: "ปริศนาคำทายยอดฮิต: hands = เข็มนาฬิกา, face = หน้าปัดนาฬิกา สิ่งที่มีทั้งสองอย่างนี้คือ A clock (นาฬิกา) ค่ะ" },
+  { tag: "ตัวอย่าง O-NET ม.3 — ข้อ 4 (สำนวนภาษา)", q: "4. Emma: Don’t you know punctuality is very important in Western culture?\nClaire: Please, don’t get mad. _____, right? I’ll do better next time.", opts: ["1. Time is on my side", "2. It’s better late than never", "3. Lost time is never found", "4. The clock has wings"], ans: 1, tr: "แคลร์: ได้โปรดอย่าโกรธเลยนะ มาสายยังดีกว่าไม่มาเลย ใช่ไหมล่ะ? คราวหน้าฉันจะปรับปรุงตัวให้ดีกว่านี้", ex: "สำนวนสุภาษิตออกสอบบ่อยมาก 'Better late than never' แปลว่า มาช้ายังดีกว่าไม่มาค่ะ" },
+  { tag: "ตัวอย่าง O-NET ม.3 — ข้อ 5 (ไวยากรณ์ & การเขียน)", q: "5. The goal of this program is to _____ participants from our school with a space to practice English.", opts: ["1. plot", "2. protect", "3. provide", "4. preserve"], ans: 2, tr: "เป้าหมายของกิจกรรมนี้คือเพื่อจัดหา/มอบพื้นที่ให้แก่ผู้เข้าร่วมจากโรงเรียนของเราได้ฝึกฝนภาษาอังกฤษ", ex: "โครงสร้างคำศัพท์ออกสอบบ่อยคือ 'provide + คน + with + สิ่งของ' (จัดหาสิ่งของให้แก่คน) สังเกตคำว่า with ด้านหลัง ตอบ provide ทันทีค่ะ" }
+];
+let ans = {};
+function rd() {
+  const b = document.getElementById("qz"); b.innerHTML = "";
+  data.forEach((it, i) => {
+    const dn = ans.hasOwnProperty(i);
+    const d = document.createElement("div"); d.className = "card";
+    d.innerHTML = "<span class='tag'>" + it.tag + "</span>" + (it.svg || "");
+    const q = document.createElement("p"); q.className = "qt"; q.innerText = it.q;
+    d.appendChild(q);
+    const g = document.createElement("div"); g.className = "grid";
+    it.opts.forEach((o, oi) => {
+      const bt = document.createElement("button"); bt.className = "opt"; bt.innerText = o;
+      if (dn) { bt.disabled = true; if (oi === it.ans) bt.classList.add("ok"); else if (oi === ans[i]) bt.classList.add("no"); }
+      else { bt.onclick = () => { ans[i] = oi; rd(); }; }
+      g.appendChild(bt);
+    });
+    d.appendChild(g);
+    if (dn) {
+      const e = document.createElement("div"); e.className = "exp";
+      const ok = ans[i] === it.ans;
+      const s1 = document.createElement("div"); s1.style.fontWeight = "bold"; s1.style.color = ok ? "#2E7D32" : "#C62828";
+      s1.innerText = (ok ? "✅ ถูกต้อง! คำตอบคือ " : "❌ ยังไม่ถูกนะ! คำตอบคือ ") + it.opts[it.ans];
+      const s2 = document.createElement("div"); s2.innerText = "คำแปล : " + it.tr;
+      const s3 = document.createElement("div"); s3.innerText = "เหตุผล : " + it.ex;
+      e.appendChild(s1); e.appendChild(s2); e.appendChild(s3); d.appendChild(e);
+    }
+    b.appendChild(d);
+  });
+  const dnCnt = Object.keys(ans).length; let sc = 0;
+  for (let k in ans) if (ans[k] === data[k].ans) sc++;
+  document.getElementById("pr").innerText = dnCnt + "/5";
+  document.getElementById("sc").innerText = sc;
+}
+function rs() { ans = {}; rd(); }
+rd();
+</script>
+</body>
+</html>
